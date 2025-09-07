@@ -1,0 +1,32 @@
+Partlist
+
+Exported from modular-attenuverter-4-teileinheiten.brd at 02.06.2023 22:44
+
+EAGLE Version 9.6.2 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Assembly variant: 
+
+Part     Value          Package            Library     Position (mm)         Orientation
+
+C10      47uF           E2,5-5             rcl         (10.937 73.729)       R180
+C11      47uF           E2,5-5             rcl         (2.743 73.935)        R180
+C12      100n           C0603              rcl         (11.452 69.843)       R0
+C13      100n           C0603              rcl         (2.7622 69.763)       R0
+D5       BAS40          SOT23              diode       (8.159 93.928)        R180
+D6       BAS40          SOT23              diode       (4.933 93.926)        R0
+IC1      TL072D         SO08               linear      (6.873 54)            R270
+IN1      FM             WQP-PJ301M-12_JACK thonkiconn  (7 80)                MR0
+IN2      AM             WQP-PJ301M-12_JACK thonkiconn  (7 18)                MR0
+OUT1     OUT            WQP-PJ301M-12_JACK thonkiconn  (7 66)                MR0
+OUT2     OUT            WQP-PJ301M-12_JACK thonkiconn  (7 32)                MR0
+P1       EVUF2A         EVUF               pot         (7 97)                MR0
+P2       EVUF2A         EVUF               pot         (7 49)                MR0
+R1       100K           R0603              resistor    (3.927 85.068)        R0
+R2       100k           R0603              resistor    (2.988 36.9926)       R0
+R5       47k            R0603              resistor    (2.232 55.511)        R270
+R6       100k           R0603              resistor    (11.644 53.621)       R270
+R9       1k             R0603              resistor    (3.005 60.819)        R180
+R10      1k             R0603              resistor    (10.941 37.066)       R0
+RU1      10r            R0603              resistor    (12.115 92.302)       R90
+RU2      10r            R0603              resistor    (1.653 92.651)        R90
+X5       057-010-1      057-010-1          con-panduit (6.78 105.085)        R270
